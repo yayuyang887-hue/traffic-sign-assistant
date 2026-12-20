@@ -1,8 +1,5 @@
 项目：基于 ConvNeXt 的交通标志批量识别与复核系统
-方向：图像分类
-开源基础：https://github.com/pytorch/vision
-GitHub 发布：尚未完成，浏览器控制连接超时。
-运行演示：打开 运行演示.html；重新推理按 README 执行。
-实验报告：实验报告.md
-模型文件：best_competition.pth，随本地完整包保留。
-原训练脚本仅作参考，本次未重新训练。
+方向：计算机视觉 / 图像分类
+仓库：https://github.com/yayuyang887-hue/traffic-sign-assistant
+完整作业包包含模型；GitHub 源码文件夹不含模型。
+查看运行演示.html，复现方法见 README.md。
